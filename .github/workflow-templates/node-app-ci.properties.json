@@ -1,0 +1,7 @@
+{
+  "name": "Node app CI (USTech)",
+  "description": "Typecheck, lint, test and build a USTech Next.js app, plus the commit-author check. Calls the reusable workflows in ustechservice/.github so changes apply org-wide.",
+  "iconName": "check",
+  "categories": ["Continuous integration", "JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$"]
+}

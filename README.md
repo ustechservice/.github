@@ -10,6 +10,8 @@ This is GitHub's [special `.github` repo](https://docs.github.com/en/communities
 |---|---|
 | `profile/README.md` | The org landing page shown at github.com/ustechservice |
 | `.github/workflows/verify-author.yml` | **Reusable callable workflow.** Any USTech repo can invoke it with 3 lines. Enforces `webmaster@ustechservice.com` author on every commit, server-side. |
+| `.github/workflows/node-app-ci.yml` | **Reusable callable workflow.** `npm ci`, typecheck, lint, test, build for a USTech Next.js app (scripts `typecheck`, `lint`, `test`, `build`). Input `node_version` (default `22`). Tests use PGlite, so no database service. |
+| `.github/workflow-templates/node-app-ci.*` | Starter template `Node app CI (USTech)`: calls `node-app-ci.yml@v2` and `verify-author.yml@v1`. |
 | `.github/workflow-templates/verify-author.*` | Starter template — shows up in the "Add workflow" UI as `Verify commit authors (USTech)` so new repos can adopt it in one click. |
 | `templates/pre-commit` | Reference `.githooks/pre-commit` to drop into new repos (Layer 2 of the local commit-author guard). |
 | `scripts/setup-repo.sh` | Reference clone-time setup script — wires `core.hooksPath` and the correct git author. |
